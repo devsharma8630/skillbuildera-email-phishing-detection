@@ -1,0 +1,92 @@
+text,label
+"Your account has been suspended. Click here to verify",phishing
+"Congratulations you won a free gift card",phishing
+"Update your bank details immediately",phishing
+"Meeting scheduled tomorrow at 10 AM",safe
+"Your order has been shipped",safe
+"Here is your OTP for login",safe
+text,label
+Your account has been suspended click here to verify,phishing
+Confirm your bank details immediately,phishing
+We detected unusual login activity verify now,phishing
+Your ATM card has been blocked update details,phishing
+Congratulations you won a lottery claim prize,phishing
+Click this link to reset your password,phishing
+Your Paytm account is blocked update now,phishing
+Free gift card available click to claim,phishing
+Urgent action required secure your account,phishing
+Verify your PAN details immediately,phishing
+Your Amazon account is locked verify now,phishing
+We noticed suspicious activity update details,phishing
+Your UPI has been disabled click here,phishing
+Claim your cashback reward now,phishing
+Your email storage is full upgrade now,phishing
+Download invoice from this link,phishing
+We blocked a login attempt verify identity,phishing
+Your bank KYC is pending update now,phishing
+Security alert reset your password,phishing
+Unusual sign-in attempt detected click link,phishing
+
+Your meeting is scheduled tomorrow,safe
+Please find attached the project report,safe
+Your order has been shipped successfully,safe
+Your OTP for login is 482913,safe
+Thank you for your purchase,safe
+Here is the invoice for your order,safe
+Reminder for class at 9 AM tomorrow,safe
+Your salary has been credited,safe
+Team lunch scheduled for today,safe
+Your subscription is active,safe
+Welcome to our service,safe
+Your appointment is confirmed,safe
+Please review the attached document,safe
+Payment received successfully,safe
+Your ticket has been booked,safe
+Monthly report is ready,safe
+Meeting rescheduled to Monday,safe
+Here is your account statement,safe
+System maintenance notice,safe
+Your feedback has been received,safe
+text,label
+Your account has been suspended click here to verify,phishing
+Confirm your bank details immediately,phishing
+We detected unusual login activity verify now,phishing
+Your ATM card has been blocked update details,phishing
+Congratulations you won a lottery claim prize,phishing
+Click this link to reset your password,phishing
+Your Paytm account is blocked update now,phishing
+Free gift card available click to claim,phishing
+Urgent action required secure your account,phishing
+Verify your PAN details immediately,phishing
+Your Amazon account is locked verify now,phishing
+We noticed suspicious activity update details,phishing
+Your UPI has been disabled click here,phishing
+Claim your cashback reward now,phishing
+Your email storage is full upgrade now,phishing
+Download invoice from this link,phishing
+We blocked a login attempt verify identity,phishing
+Your bank KYC is pending update now,phishing
+Security alert reset your password,phishing
+Unusual sign-in attempt detected click link,phishing
+
+Your meeting is scheduled tomorrow,safe
+Please find attached the project report,safe
+Your order has been shipped successfully,safe
+Your OTP for login is 482913,safe
+Thank you for your purchase,safe
+Here is the invoice for your order,safe
+Reminder for class at 9 AM tomorrow,safe
+Your salary has been credited,safe
+Team lunch scheduled for today,safe
+Your subscription is active,safe
+Welcome to our service,safe
+Your appointment is confirmed,safe
+Please review the attached document,safe
+Payment received successfully,safe
+Your ticket has been booked,safe
+Monthly report is ready,safe
+Meeting rescheduled to Monday,safe
+Here is your account statement,safe
+System maintenance notice,safe
+Your feedback has been received,safe
+
